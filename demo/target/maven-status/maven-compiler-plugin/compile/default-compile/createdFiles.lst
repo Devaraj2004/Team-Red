@@ -1,0 +1,9 @@
+org\project\repository\UserRepository.class
+org\project\service\UserService.class
+org\project\repository\SupabaseUserRepository$SupabaseUser.class
+org\project\repository\SupabaseUserRepository$SupabaseTokenResponse.class
+org\project\repository\SupabaseUserRepository.class
+org\project\Main.class
+org\project\repository\SupabaseUserRepository$SupabaseAuthResponse.class
+org\project\controller\AuthController.class
+org\project\model\User.class

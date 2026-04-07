@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>EMS Home</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+</head>
+<body>
+<div class="page-shell">
+    <div class="home-card">
+        <div class="brand">EMS</div>
+        <h1>Dashboard</h1>
+        <p class="welcome-text">Welcome, <span th:text="${name}"></span>!</p>
+        <p>You are now logged in. This session is maintained until you log out.</p>
+        <a class="secondary-button" href="/logout">Logout</a>
+    </div>
+</div>
+</body>
+</html>
